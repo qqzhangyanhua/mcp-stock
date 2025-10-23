@@ -31,13 +31,7 @@
 
 ## 使用方法
 
-### 启动服务器
 
-启动MCP服务器：
-
-```bash
-pnpm start
-```
 
 ### 配置MCP客户端
 
@@ -49,7 +43,7 @@ pnpm start
     "mcp-stock": {
       "command": "node",
       "args": [
-        "/Users/zhangyanhua/Documents/augment-projects/mcp-stock/build/index.js"
+        "/Users/zhangyanhua/Documents/augment-projects/mcp-stock/build/index.js" // 打包后的真实路径
       ]
     }
   }
